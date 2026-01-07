@@ -23,6 +23,7 @@ def main():
                 return
         screen.fill("black") # set screen background
 
+        player.update(dt) # update the player
         player.draw(screen) # draw the player
 
         pygame.display.flip()
